@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>TimeRun — Assessoria Esportiva de Corrida · Jales e Fernandópolis</title>
+<meta name="description" content="Assessoria de corrida de rua em Jales e Fernandópolis (SP) e online no Brasil. Planilha individual, acompanhamento diário e a comunidade Time Run. Quem tem um objetivo não tem desculpa.">
+<meta name="theme-color" content="#FFC400">
+<link rel="canonical" href="https://timerun.com.br/">
+<link rel="preload" as="image" href="img/hero.jpg" fetchpriority="high">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TimeRun — Assessoria Esportiva de Corrida">
+<meta property="og:description" content="Corrida de rua com planilha individual e acompanhamento. Jales, Fernandópolis e online.">
+<meta property="og:image" content="https://timerun.com.br/img/community.jpg">
+<meta property="og:url" content="https://timerun.com.br/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23141414'/%3E%3Ctext x='32' y='46' font-family='Arial Black,Arial' font-size='34' font-weight='900' fill='%23FFC400' text-anchor='middle'%3ETR%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/timerun.css">
+<link rel="stylesheet" href="css/timerun-form.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-row">
+    <a class="logo" href="#top"><img class="logo-img la" src="img/logo-black.png" alt="TimeRun Assessoria Esportiva"><img class="logo-img lp" src="img/logo-yellow.png" alt="TimeRun Assessoria Esportiva"></a>
+    <div class="nav-links">
+      <a href="#sobre">Sobre</a>
+      <a href="#corrida">Corrida</a>
+      <a href="#locais">Locais</a>
+      <a href="#treinador">Treinador</a>
+      <a href="#contato">Contato</a>
+    </div>
+    <div class="theme-toggle" role="group" aria-label="Tema">
+      <button data-theme-btn="amarelo" class="on">Amarelo</button>
+      <button data-theme-btn="preto">Preto</button>
+    </div>
+    <a data-form class="btn nav-cta" href="#contato">Quero treinar <span class="ar">→</span></a>
+    <button class="nav-burger" id="navBurger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- DRAWER -->
+<div class="drawer" id="drawer">
+  <button class="drawer-x" id="drawerX" aria-label="Fechar">✕</button>
+  <a href="#sobre">Sobre</a>
+  <a href="#corrida">Corrida</a>
+  <a href="#locais">Locais</a>
+  <a href="#treinador">Treinador</a>
+  <a href="#contato">Contato</a>
+  <a data-form class="btn" href="#contato">Quero treinar <span class="ar">→</span></a>
+</div>
+
+<!-- HERO -->
+<header class="hero" id="top" data-screen-label="Hero">
+  <div class="hero-photo" style="background-image:url('img/hero.jpg')"></div>
+  <div class="hero-inner">
+    <h1 class="rev">
+      <span class="line">Quem tem</span>
+      <span class="line">um <span class="rotwrap"><span class="rot" data-rot="objetivo|propósito|sonho|plano">objetivo</span></span></span>
+      <span class="line">não tem desculpa.</span>
+    </h1>
+    <p class="hero-sub rev" data-d="1">Planilha individual e acompanhamento diário. Presencial em Jales e Fernandópolis, ou online no Brasil todo.</p>
+    <div class="hero-actions rev" data-d="2">
+      <a data-form class="btn" href="https://wa.me/5517996074542">Começar agora <span class="ar">→</span></a>
+      <a class="btn btn-ghost" href="#corrida">Como funciona</a>
+    </div>
+  </div>
+  <span class="scroll-hint">Role ↓</span>
+</header>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Corrida de Rua</span><span>Planilha Individual</span><span>Treino Acompanhado</span><span>Jales · SP</span><span>Fernandópolis · SP</span>
+  </div>
+</div>
+
+<!-- STATS -->
+<section class="section" data-screen-label="Stats">
+  <div class="wrap">
+    <div class="stats rev">
+      <div class="stat"><div class="v" data-count="15" data-suffix="+">15+</div><div class="l">anos de estrada</div></div>
+      <div class="stat"><div class="v" data-count="2" data-prefix="0">02</div><div class="l">cidades · SP</div></div>
+      <div class="stat"><div class="v" data-count="300" data-suffix="+">300+</div><div class="l">alunos treinados</div></div>
+      <div class="stat"><div class="v" data-count="1500" data-suffix="+">1.500+</div><div class="l">preparações para provas</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="section pop tex" id="sobre" data-screen-label="A TimeRun">
+  <span class="section-cut" aria-hidden="true"><svg viewBox="0 0 1440 96" preserveAspectRatio="none"><path d="M0,96 L0,28 L 540,70 L 980,14 L 1440,56 L1440,96 Z"></path></svg></span>
+  <div class="wrap">
+    <div class="about">
+      <div class="about-media rev"><image-slot id="tr-about" placeholder="Foto da equipe / treino em grupo"></image-slot>
+        <span class="sticker alt" style="right:-10px;top:-10px;">#VEMCORRER</span>
+      </div>
+      <div class="about-body">
+        <span class="eyebrow rev">A TimeRun</span>
+        <p class="lead rev" data-d="1">Aqui ninguém corre <span class="hl"><span>sozinho.</span></span></p>
+        <p class="rev" data-d="1">A TimeRun é uma assessoria esportiva de corrida de rua que cuida da sua saúde com treino feito pra você — não planilha de prateleira. Cada aluno tem um plano no seu nível e um time pra chamar de seu.</p>
+        <ul class="about-list rev" data-d="2">
+          <li><b>01</b><span>Planilha individual, revisada de perto</span></li>
+          <li><b>02</b><span>Técnica e prevenção de lesão antes do pace</span></li>
+          <li><b>03</b><span>Do primeiro passo ao corredor de prova</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CORRIDA (focus) -->
+<section class="section" id="corrida" data-screen-label="Corrida">
+  <span class="section-cut" aria-hidden="true"><svg viewBox="0 0 1440 96" preserveAspectRatio="none"><path d="M0,96 L0,58 L 470,16 L 910,68 L 1440,24 L1440,96 Z"></path></svg></span>
+  <div class="wrap">
+    <div class="section-head rev"><span class="eyebrow">O que a gente faz</span><h2>Corrida de rua,<br>de verdade.</h2></div>
+    <div class="focus rev" data-d="1">
+      <div class="focus-body">
+        <h3>Assessoria de corrida</h3>
+        <p>Um único foco, feito com excelência: te levar a correr mais e melhor, com saúde. Planilha individual, treinos em grupo nas duas cidades e acompanhamento toda semana.</p>
+        <div class="focus-tags">
+          <span>Iniciantes</span><span>5K · 10K</span><span>Meia &amp; Maratona</span><span>Performance</span>
+        </div>
+      </div>
+      <div class="focus-media"><image-slot id="tr-corrida" placeholder="Foto — treino de corrida"></image-slot>
+        <span class="sticker s-cut" style="left:-8px;bottom:18px;">#corre</span>
+      </div>
+    </div>
+    <div class="benefits rev" data-d="2">
+      <div class="benefit"><span class="ck">✓</span><div><b>Planilha personalizada</b><span>Sob medida pra sua rotina</span></div></div>
+      <div class="benefit"><span class="ck">✓</span><div><b>App + seu relógio</b><span>Garmin, Apple Watch, Coros</span></div></div>
+      <div class="benefit"><span class="ck">✓</span><div><b>Acompanhamento diário</b><span>Ajustes constantes no plano</span></div></div>
+      <div class="benefit"><span class="ck">✓</span><div><b>Avaliação inicial</b><span>Pra traçar o seu caminho</span></div></div>
+      <div class="benefit"><span class="ck">✓</span><div><b>Presencial</b><span>Fernandópolis e Jales</span></div></div>
+      <div class="benefit"><span class="ck">✓</span><div><b>Online</b><span>Para qualquer cidade do Brasil</span></div></div>
+      <div class="benefit"><span class="ck">✓</span><div><b>Suporte nas provas</b><span>Do treino à linha de chegada</span></div></div>
+      <div class="benefit"><span class="ck">✓</span><div><b>Grupo + eventos</b><span>Comunidade que puxa você</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA — running lanes -->
+<section class="section pop" data-screen-label="Como funciona">
+  <span class="section-cut" aria-hidden="true"><svg viewBox="0 0 1440 96" preserveAspectRatio="none"><path d="M0,96 L0,28 L 540,70 L 980,14 L 1440,56 L1440,96 Z"></path></svg></span>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ico-run" viewBox="0 0 24 24"><path fill="currentColor" d="M13.49 5.48c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm-3.6 13.9l1-4.4 2.1 2v6h2v-7.5l-2.1-2 .6-3c1.3 1.5 3.3 2.5 5.5 2.5v-2c-1.9 0-3.5-1-4.3-2.4l-1-1.6c-.4-.6-1-1-1.7-1-.3 0-.5.1-.8.1l-5.2 2.2v4.7h2v-3.4l1.8-.7-1.6 8.1-4.9-1-.4 2 7 1.4z"></path></symbol></svg>
+  <div class="wrap">
+    <div class="section-head rev"><span class="eyebrow">Como funciona</span><h2>Quatro passos<br>pra largar</h2></div>
+    <div class="track rev" data-d="1">
+      <div class="lane">
+        <span class="lane-fig"><svg viewBox="0 0 24 24"><use href="#ico-run"></use></svg></span>
+        <span class="lane-num">01</span>
+        <h3 class="lane-title">Avaliação</h3>
+        <p class="lane-desc">A gente te conhece: histórico, rotina, saúde e a sua meta.</p>
+      </div>
+      <div class="lane">
+        <span class="lane-fig"><svg viewBox="0 0 24 24"><use href="#ico-run"></use></svg></span>
+        <span class="lane-num">02</span>
+        <h3 class="lane-title">Planilha</h3>
+        <p class="lane-desc">Plano individual no seu nível, montado pro seu objetivo.</p>
+      </div>
+      <div class="lane">
+        <span class="lane-fig"><svg viewBox="0 0 24 24"><use href="#ico-run"></use></svg></span>
+        <span class="lane-num">03</span>
+        <h3 class="lane-title">Treino</h3>
+        <p class="lane-desc">Conduzido de perto, com ajuste de técnica e de carga.</p>
+      </div>
+      <div class="lane">
+        <span class="lane-fig"><svg viewBox="0 0 24 24"><use href="#ico-run"></use></svg></span>
+        <span class="lane-num">04</span>
+        <h3 class="lane-title">Evolução</h3>
+        <p class="lane-desc">Revisão a cada ciclo. Você nunca treina no escuro.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCAIS -->
+<section class="section tex" id="locais" data-screen-label="Locais">
+  <span class="section-cut" aria-hidden="true"><svg viewBox="0 0 1440 96" preserveAspectRatio="none"><path d="M0,96 L0,58 L 470,16 L 910,68 L 1440,24 L1440,96 Z"></path></svg></span>
+  <div class="wrap">
+    <div class="section-head rev"><span class="eyebrow">Onde a gente treina</span><h2>Locais de treino</h2></div>
+    <div class="locais">
+      <div class="local rev">
+        <div class="local-head">
+          <span class="city"><span>Jales · SP</span></span>
+          <span class="day">TER</span>
+        </div>
+        <div class="local-body">
+          <h3>Lateral do Condomínio<br>Bela Vista</h3>
+          <div class="pin">Ponto de encontro do grupo</div>
+          <div class="when">Terça-feira · 18h15</div>
+        </div>
+      </div>
+      <div class="local rev" data-d="1">
+        <div class="local-head">
+          <span class="city"><span>Fernandópolis · SP</span></span>
+          <span class="day">QUI</span>
+        </div>
+        <div class="local-body">
+          <h3>Lagoa<br>Beira Rio</h3>
+          <div class="pin">Ponto de encontro do grupo</div>
+          <div class="when">Quinta-feira · 18h15</div>
+        </div>
+      </div>
+    </div>
+    <div class="locais-online rev" data-d="1">Mora em outra cidade? <b>Assessoria online para todo o Brasil.</b></div>
+  </div>
+</section>
+
+<!-- COMUNIDADE BAND -->
+<section class="band" data-screen-label="Comunidade">
+  <span class="section-cut" aria-hidden="true"><svg viewBox="0 0 1440 96" preserveAspectRatio="none"><path d="M0,96 L0,28 L 540,70 L 980,14 L 1440,56 L1440,96 Z"></path></svg></span>
+  <div class="band-media">
+    <img class="band-photo-d" src="img/community.jpg" alt="Equipe TimeRun na corrida">
+    <video class="band-bg" autoplay muted loop playsinline preload="metadata" poster="img/community-poster.jpg" aria-hidden="true">
+      <source src="video/community.mp4" type="video/mp4">
+    </video>
+    <video class="band-video" autoplay muted loop playsinline preload="metadata" poster="img/community-poster.jpg">
+      <source src="video/community.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="band-inner">
+    <span class="eyebrow rev">A gente corre junto</span>
+    <h2 class="rev" data-d="1">Mais que treino.<br>É um time.</h2>
+    <p class="rev" data-d="2">Prova boa é prova com a TimeRun do lado. A gente viaja, compete e comemora como time — você nunca cruza uma linha de chegada sozinho.</p>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section class="section pop" data-screen-label="Galeria">
+  <span class="section-cut" aria-hidden="true"><svg viewBox="0 0 1440 96" preserveAspectRatio="none"><path d="M0,96 L0,58 L 470,16 L 910,68 L 1440,24 L1440,96 Z"></path></svg></span>
+  <div class="wrap">
+    <div class="section-head rev"><span class="eyebrow">A TimeRun na rua</span><h2>Nossa gente</h2></div>
+    <div class="gal rev" data-d="1" id="gal">
+      <div class="gal-item tall"><image-slot id="tr-g1" placeholder="Foto"></image-slot><button class="gal-zoom" aria-label="Ampliar"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></button></div>
+      <div class="gal-item sq"><image-slot id="tr-g2" placeholder="Foto"></image-slot><button class="gal-zoom" aria-label="Ampliar"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></button></div>
+      <div class="gal-item wide"><image-slot id="tr-g3" placeholder="Foto"></image-slot><button class="gal-zoom" aria-label="Ampliar"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></button></div>
+      <div class="gal-item sq"><image-slot id="tr-g4" placeholder="Foto"></image-slot><button class="gal-zoom" aria-label="Ampliar"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></button></div>
+      <div class="gal-item tall"><image-slot id="tr-g5" placeholder="Foto"></image-slot><button class="gal-zoom" aria-label="Ampliar"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></button></div>
+      <div class="gal-item wide"><image-slot id="tr-g6" placeholder="Foto"></image-slot><button class="gal-zoom" aria-label="Ampliar"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></button></div>
+      <div class="gal-item sq"><image-slot id="tr-g7" placeholder="Foto"></image-slot><button class="gal-zoom" aria-label="Ampliar"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></button></div>
+      <div class="gal-item tall"><image-slot id="tr-g8" placeholder="Foto"></image-slot><button class="gal-zoom" aria-label="Ampliar"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></button></div>
+    </div>
+    <div class="gal-more rev" data-d="2"><button class="gal-link" data-galmodal>Ver nossa galeria →</button><a class="btn btn-ghost" href="https://instagram.com/timerunassessoria" target="_blank" rel="noopener">Instagram ↗</a></div>
+  </div>
+</section>
+
+<!-- TREINADOR -->
+<section class="section tex" id="treinador" data-screen-label="Treinador">
+  <span class="section-cut" aria-hidden="true"><svg viewBox="0 0 1440 96" preserveAspectRatio="none"><path d="M0,96 L0,28 L 540,70 L 980,14 L 1440,56 L1440,96 Z"></path></svg></span>
+  <div class="wrap">
+    <div class="coach">
+      <div class="coach-media rev"><image-slot id="tr-coach" placeholder="Foto do treinador"></image-slot>
+        <span class="ribbon">Desde 2009</span>
+      </div>
+      <div class="coach-body">
+        <span class="eyebrow rev">Quem te treina</span>
+        <h3 class="rev" data-d="1">Jeferson Falchi</h3>
+        <div class="role rev" data-d="1">Treinador · Educador Físico</div>
+        <p class="rev" data-d="2">À frente da TimeRun, o Jeferson conduz cada aluno de perto — do iniciante que nunca correu ao corredor de prova. Educador físico desde 2009, com a corrida no centro de tudo.</p>
+        <div class="coach-meta rev" data-d="2">
+          <div><div class="v skew">2009</div><div class="l">educador físico</div></div>
+          <div><div class="v skew">100%</div><div class="l">acompanhamento</div></div>
+          <div><div class="v skew">2</div><div class="l">cidades</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINISH LINE -->
+<div class="finish" aria-hidden="true"></div>
+
+<!-- DEPOIMENTOS -->
+<section class="section pop" data-screen-label="Depoimentos">
+  <div class="wrap">
+    <div class="section-head rev"><span class="eyebrow">Quem treina aqui</span><h2>Na voz deles</h2></div>
+    <div class="tests-wrap rev" data-d="1">
+      <div class="tests" id="tests">
+        <div class="test"><div class="stars">★★★★★</div><blockquote>"A melhor assessoria!"</blockquote><div class="who"><div><div class="nm">@joycemagri</div><div class="rl">no Instagram</div></div></div></div>
+        <div class="test"><div class="stars">★★★★★</div><blockquote>"Já estou com o tênis no pé. Bora!"</blockquote><div class="who"><div><div class="nm">@ritadecassia.fernandess</div><div class="rl">no Instagram</div></div></div></div>
+        <div class="test"><div class="stars">★★★★★</div><blockquote>"Essa assessoria é diferenciada."</blockquote><div class="who"><div><div class="nm">@irenemoreeira</div><div class="rl">no Instagram</div></div></div></div>
+        <div class="test"><div class="stars">★★★★★</div><blockquote>"Você é top! Excelente pessoa e profissional. Que Deus abençoe."</blockquote><div class="who"><div><div class="nm">@santosmonika</div><div class="rl">no Instagram</div></div></div></div>
+        <div class="test"><div class="stars">★★★★★</div><blockquote>"Feliz por fazer parte dessa equipe de mulheres tão incríveis, que nos motivam tanto."</blockquote><div class="who"><div><div class="nm">@priscilazanutin</div><div class="rl">no Instagram</div></div></div></div>
+      </div>
+      <div class="tests-nav"><button class="tnav" data-tdir="-1" aria-label="Anterior">‹</button><button class="tnav" data-tdir="1" aria-label="Próximo">›</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- KIT — vista a timerun -->
+<section class="kit" data-screen-label="Vista a TimeRun">
+  <div class="kit-photo"><img src="img/kit.jpg" alt="Atleta TimeRun com o kit oficial"></div>
+  <div class="kit-card rev">
+    <span class="eyebrow">O kit oficial</span>
+    <h3>Vista a<br>TimeRun</h3>
+    <p>Manguito, top e camiseta com a identidade do time. Na largada de qualquer prova, a gente se reconhece de longe.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" data-screen-label="FAQ">
+  <span class="section-cut" aria-hidden="true"><svg viewBox="0 0 1440 96" preserveAspectRatio="none"><path d="M0,96 L0,28 L 540,70 L 980,14 L 1440,56 L1440,96 Z"></path></svg></span>
+  <div class="wrap">
+    <div class="section-head rev"><span class="eyebrow">Dúvidas</span><h2>Perguntas frequentes</h2></div>
+    <div class="faq rev" data-d="1">
+      <div class="faq-item"><button class="faq-q"><span class="qn">01</span> Nunca corri. Posso começar?<span class="pl"></span></button><div class="faq-a"><div class="faq-a-in"><p>Pode, e é pra você que a gente existe. A avaliação define seu ponto de partida e o plano é feito pro seu nível — um passo de cada vez.</p></div></div></div>
+      <div class="faq-item"><button class="faq-q"><span class="qn">02</span> Onde ficam os treinos?<span class="pl"></span></button><div class="faq-a"><div class="faq-a-in"><p>Em Jales/SP, na lateral do Condomínio Bela Vista (terças, 18h15), e em Fernandópolis/SP, na Lagoa Beira Rio (quintas, 18h15).</p></div></div></div>
+      <div class="faq-item"><button class="faq-q"><span class="qn">03</span> Preciso de tênis ou relógio especial?<span class="pl"></span></button><div class="faq-a"><div class="faq-a-in"><p>Só roupa leve e um tênis confortável. Relógio com GPS ajuda, mas não é obrigatório pra começar — dá pra evoluir e investir depois.</p></div></div></div>
+      <div class="faq-item"><button class="faq-q"><span class="qn">04</span> Como faço pra entrar?<span class="pl"></span></button><div class="faq-a"><div class="faq-a-in"><p>Chama a gente no WhatsApp (17) 99607-4542 ou no Instagram @timerunassessoria. Temos vagas abertas e o primeiro contato é sem compromisso.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="contato" data-screen-label="Contato">
+  <span class="section-cut" aria-hidden="true"><svg viewBox="0 0 1440 96" preserveAspectRatio="none"><path d="M0,96 L0,58 L 470,16 L 910,68 L 1440,24 L1440,96 Z"></path></svg></span>
+  <div class="cta-chev" aria-hidden="true"><span>»»</span><span>««</span></div>
+  <div class="wrap">
+    <span class="eyebrow rev">Bora?</span>
+    <h2 class="rev" data-d="1">Sua meta<br>começa agora.</h2>
+    <p class="rev" data-d="2">Temos vagas abertas em Jales e Fernandópolis. Chama a gente e vem cuidar da sua saúde com a TimeRun.</p>
+    <div class="hero-actions rev" data-d="2">
+      <a data-form class="btn btn-wpp" href="https://wa.me/5517996074542">Começar agora <span class="ar">→</span></a>
+      <a class="btn btn-ghost" href="https://instagram.com/timerunassessoria">@timerunassessoria</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <a class="logo" href="#top"><img class="logo-img la" src="img/logo-black.png" alt="TimeRun Assessoria Esportiva"><img class="logo-img lp" src="img/logo-yellow.png" alt="TimeRun Assessoria Esportiva"></a>
+      <div class="foot-meta">
+        <span>Jales · SP</span><span>Fernandópolis · SP</span><span>(17) 99607-4542</span><span>@timerunassessoria</span>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 TimeRun Assessoria Esportiva</span>
+      <a href="https://wa.me/5519996511995?text=Ol%C3%A1%2C%20peguei%20seu%20contato%20no%20Time%20Run%20e%20gostaria%20de%20construir%20meu%20site." target="_blank" rel="noopener">Feito por Leandro Neto</a>
+    </div>
+  </div>
+</footer>
+
+
+<!-- FULL GALLERY MODAL -->
+<div class="galModal" id="galModal" aria-hidden="true">
+  <div class="gm-head"><h3>Nossa galeria</h3><button class="gm-x" aria-label="Fechar">✕</button></div>
+  <div class="gm-body"><div class="gal">
+      <div class="gal-item tall"><image-slot id="tr-gm1" placeholder="Foto"></image-slot><button class="gal-zoom" aria-label="Ampliar"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></button></div>
+      <div class="gal-item sq"><image-slot id="tr-gm2" placeholder="Foto"></image-slot><button class="gal-zoom" aria-label="Ampliar"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></button></div>
+      <div class="gal-item wide"><image-slot id="tr-gm3" placeholder="Foto"></image-slot><button class="gal-zoom" aria-label="Ampliar"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></button></div>
+      <div class="gal-item sq"><image-slot id="tr-gm4" placeholder="Foto"></image-slot><button class="gal-zoom" aria-label="Ampliar"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></button></div>
+      <div class="gal-item tall"><image-slot id="tr-gm5" placeholder="Foto"></image-slot><button class="gal-zoom" aria-label="Ampliar"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></button></div>
+      <div class="gal-item wide"><image-slot id="tr-gm6" placeholder="Foto"></image-slot><button class="gal-zoom" aria-label="Ampliar"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></button></div>
+      <div class="gal-item tall"><image-slot id="tr-gm7" placeholder="Foto"></image-slot><button class="gal-zoom" aria-label="Ampliar"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></button></div>
+      <div class="gal-item sq"><image-slot id="tr-gm8" placeholder="Foto"></image-slot><button class="gal-zoom" aria-label="Ampliar"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></button></div>
+      <div class="gal-item wide"><image-slot id="tr-gm9" placeholder="Foto"></image-slot><button class="gal-zoom" aria-label="Ampliar"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></button></div>
+      <div class="gal-item sq"><image-slot id="tr-gm10" placeholder="Foto"></image-slot><button class="gal-zoom" aria-label="Ampliar"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></button></div>
+      <div class="gal-item tall"><image-slot id="tr-gm11" placeholder="Foto"></image-slot><button class="gal-zoom" aria-label="Ampliar"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></button></div>
+      <div class="gal-item wide"><image-slot id="tr-gm12" placeholder="Foto"></image-slot><button class="gal-zoom" aria-label="Ampliar"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></button></div>
+      <div class="gal-item sq"><image-slot id="tr-gm13" placeholder="Foto"></image-slot><button class="gal-zoom" aria-label="Ampliar"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></button></div>
+      <div class="gal-item tall"><image-slot id="tr-gm14" placeholder="Foto"></image-slot><button class="gal-zoom" aria-label="Ampliar"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></button></div>
+      <div class="gal-item wide"><image-slot id="tr-gm15" placeholder="Foto"></image-slot><button class="gal-zoom" aria-label="Ampliar"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg></button></div>
+  </div></div>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lb" id="lb" aria-hidden="true">
+  <button class="lb-x" id="lbX" aria-label="Fechar">✕</button>
+  <div class="lb-count" id="lbCount"></div>
+  <button class="lb-nav lb-prev" data-ldir="-1" aria-label="Anterior">‹</button>
+  <div class="lb-stage" id="lbStage"></div>
+  <button class="lb-nav lb-next" data-ldir="1" aria-label="Próximo">›</button>
+  <div class="lb-film" id="lbFilm"></div>
+</div>
+
+<!-- WHATSAPP FAB -->
+<a class="wfab" href="https://wa.me/5517996074542?text=Ol%C3%A1!%20Quero%20treinar%20com%20a%20TimeRun." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.2 1.6 6L4 29l8.2-1.6c1.7.9 3.7 1.4 5.8 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-4.8 1 1-4.7-.3-.4C5.5 18.4 5 16.7 5 15c0-6 4.9-10.9 11-10.9S27 9 27 15s-4.9 9.8-11 9.8zm6-7.4c-.3-.2-1.9-1-2.2-1-.3-.1-.5-.2-.8.1-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-1.8-.9-3-1.6-4.2-3.6-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6s-.8-1.9-1-2.5c-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.3 1.4 3.5c.2.3 2.5 3.8 6 5.3 2.2.9 3 1 4.1.9.7-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"></path></svg>
+  <span class="wfab-txt">Fale com a gente</span>
+</a>
+
+<script src="js/image-slot.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/timerun.js"></script>
+<script src="js/timerun-form.js"></script>
+</body>
+</html>
