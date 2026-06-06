@@ -7,7 +7,7 @@ Site estático da TimeRun Assessoria Esportiva. Pronto para a Vercel.
 deploy/
 ├─ index.html                  página única (todo o site)
 ├─ vercel.json                 config da Vercel (cache + URLs limpas)
-├─ .image-slots.state.json     fotos da galeria/seções (NÃO apagar — é o que faz as fotos aparecerem)
+├─ image-slots.state.json     fotos da galeria/seções (NÃO apagar — é o que faz as fotos aparecerem)
 ├─ css/                        timerun.css, timerun-form.css
 ├─ js/                         timerun.js, timerun-form.js, image-slot.js
 ├─ img/                        hero.jpg, community.jpg, community-poster.jpg, kit.jpg, logo-black.png, logo-yellow.png
@@ -25,7 +25,8 @@ deploy/
 6. HTTPS é automático. Propagação do DNS: minutos a algumas horas.
 
 ## Observações
-- As fotos vêm embutidas em `.image-slots.state.json` — já vão no deploy.
+- As fotos vêm embutidas em `image-slots.state.json` — já vão no deploy.
+  (NÃO renomear pra começar com ponto: a Vercel não serve arquivos `.algo`.)
 - Imagens otimizadas (JPEG). Hero com preload. Vídeo só metadata + poster.
 - Para trocar uma foto da galeria depois, é preciso editar pelo projeto-fonte
   (TimeRun.html na raiz) e regerar esta pasta.
